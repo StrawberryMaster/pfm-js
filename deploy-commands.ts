@@ -15,7 +15,7 @@ for (const folder of commandFolders) {
 
     for (const file of commandFiles) {
         const filePath = path.join(commandsPath, file);
-        
+
         const command = await import(filePath);
 
         if ('data' in command && 'execute' in command) {
